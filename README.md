@@ -1,6 +1,6 @@
 # EU Public Tenders Monitor - TED & BOAMP (Only New)
 
-Monitor public procurement notices from TED (all EU countries) and BOAMP (France) by keyword, country, CPV code, deadline and value. One clean schema, official source links, optional mode that returns only notices you have not received before. No personal data.
+Reads public procurement notices from TED (all EU countries) and BOAMP (France) open-data APIs. Input: keywords, countries, CPV codes, notice types, dates, deadline, value. Output: one record per notice with buyer, CPV, value, deadline and official link. Only-new mode. No contact persons.
 
 **▶ Run it on Apify Store: https://apify.com/far003/eu-public-tenders**
 
@@ -137,7 +137,7 @@ print(items)
 
 ## Pricing
 
-Pay per result — see the current price on the Store page.
+Pay per event, no subscription. The current price, and what is free, is on the [Apify Store page](https://apify.com/far003/eu-public-tenders).
 
 ## Data source & licence
 
